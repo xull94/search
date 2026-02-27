@@ -1,0 +1,18 @@
+{
+  "search.placeholder": "请输入搜索关键词",
+  "search.button": "搜索",
+  "search.noData": "暂无数据",
+  "search.loading": "加载中...",
+  "search.results": "搜索结果",
+  "label.dataSource": "数据源",
+  "label.searchField": "搜索字段",
+  "label.displayFields": "显示字段",
+  "label.pageSize": "每页条数",
+  "label.filter": "筛选条件",
+  "label.addFilter": "添加筛选",
+  "confirm": "确定",
+  "cancel": "取消",
+  "please.config": "请点击右上角配置搜索",
+  "placeholder.select": "请选择",
+  "placeholder.input": "请输入"
+}

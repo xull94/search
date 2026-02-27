@@ -1,0 +1,32 @@
+@import "reset-css";
+
+body[theme-mode="light"] {
+    --bg-body: #fff;
+    --divider: rgba(31, 35, 41, 0.15);
+    --ccm-chart-N700: #1f2329;
+    --ccm-chart-B500: #3370ff;
+    --ccm-chart-I500: #7f3bf5;
+    --ccm-chart-G500: #34d399;
+    --ccm-chart-W500: #14c0ff;
+    --ccm-chart-Y500: #ffc60a;
+    --ccm-chart-O500: #ff9f43;
+    --ccm-chart-R400: #f56565;
+}
+
+body[theme-mode="dark"] {
+    --bg-body: #000;
+    --divider: rgba(255, 255, 255, 0.15);
+    --ccm-chart-N700: #ffffff;
+    --ccm-chart-B500: #4e83fd;
+    --ccm-chart-I500: #935af6;
+    --ccm-chart-G500: #34d399;
+    --ccm-chart-W500: #50cefb;
+    --ccm-chart-Y500: #fad355;
+    --ccm-chart-O500: #ff9f43;
+    --ccm-chart-R400: #f56565;
+}
+
+body {
+    background-color: var(--bg-body);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}

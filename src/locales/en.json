@@ -1,0 +1,18 @@
+{
+  "search.placeholder": "Enter search keywords",
+  "search.button": "Search",
+  "search.noData": "No data",
+  "search.loading": "Loading...",
+  "search.results": "Search Results",
+  "label.dataSource": "Data Source",
+  "label.searchField": "Search Field",
+  "label.displayFields": "Display Fields",
+  "label.pageSize": "Items per page",
+  "label.filter": "Filter Conditions",
+  "label.addFilter": "Add Filter",
+  "confirm": "Confirm",
+  "cancel": "Cancel",
+  "please.config": "Please click the upper right corner to configure search",
+  "placeholder.select": "Please select",
+  "placeholder.input": "Please input"
+}
