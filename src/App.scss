@@ -1,4 +1,4 @@
-@import "reset-css";
+/* 使用 import 语句在 JS 文件中导入 reset-css，这里直接使用样式变量 */
 
 body[theme-mode="light"] {
     --bg-body: #fff;
